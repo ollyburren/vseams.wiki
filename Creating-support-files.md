@@ -41,3 +41,9 @@ Open ./support/cal_r2_1kg_vcf.pl in a text editor and alter configuration settin
 After this has run we next need to extract the r2 matrices from the R objects created. To do this open ./support/split_r2_1kg_vcf.pl in a text editor and alter the configuration settings.
 
 `perl split_r2_1kg_vcf.pl > split_r2_1kg_vcf.out 2>&1 &`
+
+### Creating index
+
+We next create an index file that allows fast access to a particular LD matrix file based on physical overlap.
+
+create_hapmap_index.R
