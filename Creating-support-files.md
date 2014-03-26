@@ -10,7 +10,7 @@ Next open ./support/R/generate_hapmap_recomb_regions.R alter the recomb.dir para
 
 `Rscript --vanilla ./support/R/generate_hapmap_recomb_regions.R`
 
-### Creating LD matrices using 1kgenomes data.
+### Downloading and index 1000 genome files
 
 First download genotype data for population you are interested in, we use EUR population.
 
@@ -27,10 +27,17 @@ Sometimes these are not sorted correctly and tabix will moan. It's relatively si
 Of course the above command can be looped but that is left as an exercise for the reader.
 
 Tabix works with bgzipped files therefore we need to convert and then we can create a tabix index.
+`for i in `\ls *.gz`;do echo "Processing $i"; zcat $i | bgzip -c > $(basename $i .gz).bgz;echo "TABIXing $i"; tabix -p vcf $(basename $i .gz).bgz; done`
 
-`zcat file | bgzip -c > file.bgz; tabix -p vcf -f file.bgz`
 
-Hopefully now we have a directory of tabixed index vcf files. Next step is to use these to compute LD genomewide based on the recombination regions we have created. However, there is an intermediate step first of converting VCF format to snpMatrix format so we can compute these in R using the snpStats package.
+Hopefully now we have a directory of tabixed index vcf files. Next step is to use these to compute LD genomewide based on the recombination regions we have created.
 
- 
+### Computing LD
 
+Open ./support/cal_r2_1kg_vcf.pl in a text editor and alter configuration settings. It's advisable to set the test flag to 1 when running initially to aid with debugging (see $logdir parameter also).
+
+`perl cal_r2_1kg_vcf.pl > cal_r2_1kg_vcf.out 2>&1 &`
+
+After this has run we next need to extract the r2 matrices from the R objects created. To do this open ./support/split_r2_1kg_vcf.pl in a text editor and alter the configuration settings.
+
+`perl split_r2_1kg_vcf.pl > split_r2_1kg_vcf.out 2>&1 &`
