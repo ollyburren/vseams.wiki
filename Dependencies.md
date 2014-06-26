@@ -36,7 +36,7 @@ Versions used are in parenthesis.
 
 ### R sessioninfo()
 
-	\> sessionInfo()
+	> sessionInfo()
 	R version 3.1.0 (2014-04-10)
 	Platform: x86_64-pc-linux-gnu (64-bit)
 	
