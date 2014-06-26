@@ -36,7 +36,7 @@ Versions used are in parenthesis.
 
 ### R sessioninfo()
 
-`> sessionInfo()
+> sessionInfo()
 R version 3.1.0 (2014-04-10)
 Platform: x86_64-pc-linux-gnu (64-bit)
 
@@ -62,4 +62,4 @@ loaded via a namespace (and not attached):
  [1] Biostrings_2.28.0 bitops_1.0-5      BSgenome_1.28.0   grid_3.1.0       
  [5] lattice_0.20-29   plyr_1.8          RCurl_1.95-4.1    reshape2_1.2.2   
  [9] Rsamtools_1.12.3  stats4_3.1.0      stringr_0.6.2     tools_3.1.0      
-[13] XML_3.96-1.1      zlibbioc_1.6.0`   
+[13] XML_3.96-1.1      zlibbioc_1.6.0 
