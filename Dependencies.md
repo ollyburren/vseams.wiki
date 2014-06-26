@@ -1,8 +1,8 @@
 ## Required software
 
-perl v5.14.2
-R v3.1.0
-tabix (v0.2.6)
+* perl v5.14.2
+* R v3.1.0
+* tabix (v0.2.6)
 
 ## Required Libraries
 
@@ -10,29 +10,29 @@ tabix (v0.2.6)
 
 Versions used are in parenthesis.
 
-Config::IniFiles (v2.82) http://search.cpan.org/~shlomif/Config-IniFiles-2.82/
-Term::ReadKey (v2.30) http://search.cpan.org/~jstowe/TermReadKey-2.30/
-File::Path (v2.08_01) http://search.cpan.org/~dland/File-Path-2.09/
-File::Temp (v0.22) http://search.cpan.org/~dagolden/File-Temp-0.2304/
-Data::Dumper (v2.130_02) http://search.cpan.org/~smueller/Data-Dumper-2.151/
-Scalar::Util (v1.23) http://search.cpan.org/~pevans/Scalar-List-Utils-1.39/
+* Config::IniFiles (v2.82) http://search.cpan.org/~shlomif/Config-IniFiles-2.82/
+* Term::ReadKey (v2.30) http://search.cpan.org/~jstowe/TermReadKey-2.30/
+* File::Path (v2.08_01) http://search.cpan.org/~dland/File-Path-2.09/
+* File::Temp (v0.22) http://search.cpan.org/~dagolden/File-Temp-0.2304/
+* Data::Dumper (v2.130_02) http://search.cpan.org/~smueller/Data-Dumper-2.151/
+* Scalar::Util (v1.23) http://search.cpan.org/~pevans/Scalar-List-Utils-1.39/
 
 ##R (note some of these have dependencies)
 
 ###bioconductor packages
 
-biomaRt (v2.17.2)
-GenomicRanges (v1.12.4)
-rtracklayer (v1.20.2)
-snpStats(v1.10.0)
+* biomaRt (v2.17.2)
+* GenomicRanges (v1.12.4)
+* rtracklayer (v1.20.2)
+* snpStats(v1.10.0)
 
 ###CRAN
 
-corpcor (v1.6.6)
-data.table (v1.9.2)
-Matrix (v1.1-4)
-mvtnorm (v0.9-9995)
-wgsea (v1.7.2)
+* corpcor (v1.6.6)
+* data.table (v1.9.2)
+* Matrix (v1.1-4)
+* mvtnorm (v0.9-9995)
+* wgsea (v1.7.2)
 
 ### R sessioninfo()
 
