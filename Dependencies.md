@@ -36,30 +36,30 @@ Versions used are in parenthesis.
 
 ### R sessioninfo()
 
-> sessionInfo()
-R version 3.1.0 (2014-04-10)
-Platform: x86_64-pc-linux-gnu (64-bit)
-
-locale:
- [1] LC_CTYPE=en_GB.UTF-8       LC_NUMERIC=C              
- [3] LC_TIME=en_GB.UTF-8        LC_COLLATE=en_GB.UTF-8    
- [5] LC_MONETARY=en_GB.UTF-8    LC_MESSAGES=en_GB.UTF-8   
- [7] LC_PAPER=en_GB.UTF-8       LC_NAME=C                 
- [9] LC_ADDRESS=C               LC_TELEPHONE=C            
-[11] LC_MEASUREMENT=en_GB.UTF-8 LC_IDENTIFICATION=C       
-
-attached base packages:
-[1] splines   parallel  stats     graphics  grDevices utils     datasets 
-[8] methods   base     
-
-other attached packages:
- [1] wgsea_1.7.2          snpStats_1.10.0      survival_2.37-4     
- [4] rtracklayer_1.20.2   mvtnorm_0.9-9995     Matrix_1.1-4        
- [7] GenomicRanges_1.12.4 IRanges_1.18.1       BiocGenerics_0.6.0  
-[10] data.table_1.9.2     corpcor_1.6.6        biomaRt_2.17.2      
-
-loaded via a namespace (and not attached):
- [1] Biostrings_2.28.0 bitops_1.0-5      BSgenome_1.28.0   grid_3.1.0       
- [5] lattice_0.20-29   plyr_1.8          RCurl_1.95-4.1    reshape2_1.2.2   
- [9] Rsamtools_1.12.3  stats4_3.1.0      stringr_0.6.2     tools_3.1.0      
-[13] XML_3.96-1.1      zlibbioc_1.6.0 
+	\> sessionInfo()
+	R version 3.1.0 (2014-04-10)
+	Platform: x86_64-pc-linux-gnu (64-bit)
+	
+	locale:
+	 [1] LC_CTYPE=en_GB.UTF-8       LC_NUMERIC=C              
+	 [3] LC_TIME=en_GB.UTF-8        LC_COLLATE=en_GB.UTF-8    
+	 [5] LC_MONETARY=en_GB.UTF-8    LC_MESSAGES=en_GB.UTF-8   
+	 [7] LC_PAPER=en_GB.UTF-8       LC_NAME=C                 
+	 [9] LC_ADDRESS=C               LC_TELEPHONE=C            
+	[11] LC_MEASUREMENT=en_GB.UTF-8 LC_IDENTIFICATION=C       
+	
+	attached base packages:
+	[1] splines   parallel  stats     graphics  grDevices utils     datasets 
+	[8] methods   base     
+	
+	other attached packages:
+	 [1] wgsea_1.7.2          snpStats_1.10.0      survival_2.37-4     
+	 [4] rtracklayer_1.20.2   mvtnorm_0.9-9995     Matrix_1.1-4        
+	 [7] GenomicRanges_1.12.4 IRanges_1.18.1       BiocGenerics_0.6.0  
+	[10] data.table_1.9.2     corpcor_1.6.6        biomaRt_2.17.2      
+	
+	loaded via a namespace (and not attached):
+	 [1] Biostrings_2.28.0 bitops_1.0-5      BSgenome_1.28.0   grid_3.1.0       
+	 [5] lattice_0.20-29   plyr_1.8          RCurl_1.95-4.1    reshape2_1.2.2   
+	 [9] Rsamtools_1.12.3  stats4_3.1.0      stringr_0.6.2     tools_3.1.0      
+	[13] XML_3.96-1.1      zlibbioc_1.6.0   
