@@ -6,7 +6,9 @@ First download recombination data
 `curl -s
 http://hapmap.ncbi.nlm.nih.gov/downloads/recombination/2011-01_phaseII_B37/genetic_map_HapMapII_GRCh37.tar.gz | tar -xvz`
 
-Next open ./support/R/generate_hapmap_recomb_regions.R alter the recomb.dir parameter to the location the downloaded recombination data (./2011-01_phaseII_B37_recombination). Alter the out.dir to point to a suitable location and save the file.
+Next open ./support/R/generate_hapmap_recomb_regions.R alter the recomb.dir parameter to the location of the downloaded recombination data (./2011-01_phaseII_B37_recombination). Alter the out.dir to point to a suitable location and save the file.
+
+Run script:
 
 `Rscript --vanilla ./support/R/generate_hapmap_recomb_regions.R`
 
