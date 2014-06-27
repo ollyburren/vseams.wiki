@@ -40,5 +40,15 @@ All VSEAMS analysis is configured within an ini file, this is because there are 
 `myinteresinggwas:/pathto/interestinggwas/gwas.bed`
 6. region_set_file - this is a path to the file described above in Preparing Gene list section.
 7. exclude_regions - This allows you to exclude certain genomic regions from your analysis - just supply a bed formatted file for the regions to exclude. E.g. to exclude MHC
+
 `chr6 25000000 35000000 MHC 0`
 
+8. Final step is define what to test against what. 
+
+    [TEST mytest1]
+    ## this parameter must match a set of genes or regions defined in region_set_file 
+    test_set=test1
+    ## this parameter must match a set of genes or regions defined in region_set_file 
+    control_set=control1
+
+You can have as many of these sections as you would like but the test_set and control_set variables must be defined in your region set file.
