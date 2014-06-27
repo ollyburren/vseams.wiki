@@ -1,3 +1,10 @@
+### Introduction
+
+Some of VSEAMS efficiency is derived from the fact that it's not too onerous with modern GRID computing to 
+compute and store LD for blocks of the genome. In the future, and subject to interest it might be possible to make this resource available for download. For the time being however, we provide some scripts that will allow interested users to compute these files for their reference files for interest. 
+
+Note these files are required for VSEAMS to run but this is a one off setup task and once complete the files are relevant to all subsequent analysis.
+
 ### Creating recombination blocks using HapMap data
 
 First download recombination data
@@ -12,7 +19,10 @@ Run script:
 
 `Rscript --vanilla ./support/R/generate_hapmap_recomb_regions.R`
 
-### Downloading and index 1000 genome files
+### Downloading and indexing 1000 genome files
+
+## Prerequisites
+If you have all of the Perl and R libraries installed see [here](https://github.com/ollyburren/vseams/wiki/Dependencies) you should have all that is necessary for the following steps. You will however need tabix see [here](http://samtools.sourceforge.net/) for further details.
 
 First download genotype data for population you are interested in, we use EUR population.
 
@@ -31,7 +41,6 @@ Of course the above command can be looped but that is left as an exercise for th
 Tabix works with bgzipped files therefore we need to convert and then we can create a tabix index.
 `for i in `\ls *.gz`;do echo "Processing $i"; zcat $i | bgzip -c > $(basename $i .gz).bgz;echo "TABIXing $i"; tabix -p vcf $(basename $i .gz).bgz; done`
 
-
 Hopefully now we have a directory of tabixed index vcf files. Next step is to use these to compute LD genomewide based on the recombination regions we have created.
 
 ### Computing LD
@@ -47,5 +56,6 @@ After this has run we next need to extract the r2 matrices from the R objects cr
 ### Creating index
 
 We next create an index file that allows fast access to a particular LD matrix file based on physical overlap.
+Open ./support/create_hapmap_index.R in a text editor and update in.dir parameter to point to the output directory of the split_r2_1kg_vcf.pl command, out.file is the source file for the object created (note that it is an R object so give it a suitable extension).
 
 create_hapmap_index.R
