@@ -32,6 +32,8 @@ Alternatively if you are interested in genomic intervals rather than gene annota
 
 All VSEAMS analysis is configured within an ini file, this is because there are many parameters that can be altered. It has a benefit that all of the parameters for an experiment are stored for future reference. A template ini file is provided [here](http://github.com/ollyburren/vseams/blob/master/ini/default.ini) which should detail what all of the settings do. However there is a discussion below on what needs to be altered for a simple VSEAMS run.
 
+### File dependencies
+
 1. base_dir - set this to a path that will hold all your VSEAMS analysis, it will get quite large so a good suggestion is some scratch space if you have some available. Once set it probably won't change much for other analysis.
 2. name - set this to a name for your analysis. It becomes a sub_dir under base_dir that holds all analysis.
 3. sigma_cache_dir - set this to a location with a large amount of disk space. VSEAMS caches sigma generation so that it can be used for alternative analysis.
@@ -42,6 +44,8 @@ All VSEAMS analysis is configured within an ini file, this is because there are 
 7. exclude_regions - This allows you to exclude certain genomic regions from your analysis - just supply a bed formatted file for the regions to exclude. E.g. to exclude MHC
 
 `chr6 25000000 35000000 MHC 0`
+
+### Setting up tests
 
 Final step is define what to test against what. 
 
