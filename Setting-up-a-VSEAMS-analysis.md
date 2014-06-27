@@ -43,7 +43,7 @@ All VSEAMS analysis is configured within an ini file, this is because there are 
 
 `chr6 25000000 35000000 MHC 0`
 
-8. Final step is define what to test against what. 
+Final step is define what to test against what. 
 
     [TEST mytest1]
     ## this parameter must match a set of genes or regions defined in region_set_file 
