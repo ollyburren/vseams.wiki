@@ -37,7 +37,7 @@ All VSEAMS analysis is configured within an ini file, this is because there are 
 1. base_dir - set this to a path that will hold all your VSEAMS analysis, it will get quite large so a good suggestion is some scratch space if you have some available. Once set it probably won't change much for other analysis.
 2. name - set this to a name for your analysis. It becomes a sub_dir under base_dir that holds all analysis.
 3. sigma_cache_dir - set this to a location with a large amount of disk space. VSEAMS caches sigma generation so that it can be used for alternative analysis.
-4. ld_index_file - set this to the path of the index file generated after having run through the 'Creating support file' section.
+4. ld_index_file - set this to the path of the index file generated after having run through the 'Creating support file' [section](http://github.com/ollyburren/vseams/wiki/Creating-support-files).
 5.  datasets - add a list of the GWAS datasets you wish to interrogate (Preparing GWAS summary stats above). It's colon separated with the first field being a label for the dataset e.g.
 `myinteresinggwas:/pathto/interestinggwas/gwas.bed`
 6. region_set_file - this is a path to the file described above in Preparing Gene list section.
