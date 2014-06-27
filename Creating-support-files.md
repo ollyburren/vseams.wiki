@@ -60,4 +60,4 @@ Open ./support/create_hapmap_index.R in a text editor and update in.dir paramete
 
 Finally run 
 
-Rscript --vanilla ./support/R/create_hapmap_index.R`
+`Rscript --vanilla ./support/R/create_hapmap_index.R`
