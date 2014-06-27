@@ -58,4 +58,6 @@ After this has run we next need to extract the r2 matrices from the R objects cr
 We next create an index file that allows fast access to a particular LD matrix file based on physical overlap.
 Open ./support/create_hapmap_index.R in a text editor and update in.dir parameter to point to the output directory of the split_r2_1kg_vcf.pl command, out.file is the source file for the object created (note that it is an R object so give it a suitable extension).
 
-create_hapmap_index.R
+Finally run 
+
+Rscript --vanilla ./support/R/create_hapmap_index.R`
