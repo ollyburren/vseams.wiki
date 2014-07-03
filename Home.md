@@ -4,7 +4,7 @@
 
 ## What is VSEAMS
 
-VSEAMS is a pipeline for investigating whether a set of gene/genomic intervals is enriched for genome wide association study (GWAS) p-values for a particular trait. Although classical gene set enrichment techniques are relevant the degree of correlation between single nucleotide polymorphisms (SNPs) due to linkage disequilibrium needs to be adjusted for. Many genome-wide techniques use underlying genotype datasets to adjust for this correlation, however this can be computationally expensive, requires access to raw genotype data and is unsuitable for certain types of analysis. VSEAMS attempts to fix all this and only requires access to the set of summary statistics for the GWAS of interest.
+VSEAMS is a pipeline for investigating whether a set of gene/genomic intervals is enriched for genome wide association study (GWAS) p-values for a particular trait. Although classical gene set enrichment techniques are relevant the degree of correlation between single nucleotide polymorphisms (SNPs) due to linkage disequilibrium needs to be adjusted for. Most  techniques use underlying genotype datasets to adjust for this correlation, however this can be computationally expensive, requires access to raw genotype data and is unsuitable for certain types of analysis. VSEAMS attempts to overcome this and only requires access to the set of summary statistics for the GWAS of interest.
 
 ## How it works
 
