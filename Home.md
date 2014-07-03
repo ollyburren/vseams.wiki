@@ -1,6 +1,6 @@
 # **VSEAMS**
 
-**V** ariant Set Enrichment Analysis using Multivariate Sampling. 
+**V** ariant **S** et **E** nrichment **A** nalysis using **M** ultivariate **S** ampling. 
 
 ## What is VSEAMS
 
