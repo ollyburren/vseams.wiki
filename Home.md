@@ -20,4 +20,4 @@ Finally you can configure and run an analysis. The details of how to do this are
 
 ## Help
 
-If you need any help or have any questions please contact me. I'm actively working on developing the method as well as the implementation (with hindsight there are certain inefficiency that I would like to remove), however if you have any suggestions for improving this software please let me know.
+If you need any help or have any questions please contact me. I'm actively working on developing the method as well as the implementation (with hindsight there are certain inefficiency that I would like to remove), if you have any suggestions for improving this software please let me know.
