@@ -16,4 +16,8 @@ VSEAMS is a pipeline that uses PERL to marshal files and submit and track sets o
 
 Once you have these dependencies you will need to create reference files that VSEAMS needs to run the process for doing this is detailed in the [Creating support files](http://github.com/ollyburren/vseams/wiki/Creating-support-files) section of this wiki.
 
-Finally you can configure and run an analysis the details of how to do this are found under the 
+Finally you can configure and run an analysis. The details of how to do this are found under the [Setting up a VSEAMS analysis](http://github.com/ollyburren/vseams/wiki/Setting-up-a-VSEAMS-analysis) section of this wiki.
+
+## Help
+
+If you need any help or have any questions please contact me. I'm actively working on developing the method as well as the implementation (with hindsight there are certain inefficiency that I would like to remove), however if you have any suggestions for improving this software please let me know.
