@@ -12,4 +12,4 @@ Please take a look at our pre-publication manuscript for more details available 
 
 ## How to set up and install
 
-VSEAMS is a pipeline that uses PERL to marshal files and submit and track sets of jobs on a computing grid. The heavy computational lifting is deferred to the R statistical environment. All dependencies that should be installed are detailed in  
+VSEAMS is a pipeline that uses PERL to marshal files and submit and track sets of jobs on a computing grid. The heavy computational lifting is deferred to the R statistical environment. All dependencies that should be installed are detailed in  the [Dependencies](http://github.com/ollyburren/vseams/wiki/Dependencies) section of this wiki.
