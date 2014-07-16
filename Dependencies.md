@@ -51,7 +51,7 @@ These can be installed within R as
 > install.packages(c("corpcor","data.table","Matrix","mvtnorm","wgsea"))
 ```
 
-### R sessioninfo()
+The R we used is:
 
 	> sessionInfo()
 	R version 3.1.0 (2014-04-10)
