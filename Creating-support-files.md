@@ -50,7 +50,7 @@ If you have all of the Perl and R libraries installed see [here](https://github.
 First download genotype data for population you are interested in, we use EUR population.
 
 ```
-curl -s ftp://share.sph.umich.edu/1000genomes/fullProject/2012.03.14/phase1_release_v3.20101123.snps_indels_svs.genotypes.refpanel.EUR.vcf.gz.tgz
+curl -s ftp://share.sph.umich.edu/1000genomes/fullProject/2012.03.14/phase1_release_v3.20101123.snps_indels_svs.genotypes.refpanel.EUR.vcf.gz.tgz | tar -xvzf -
 mkdir by.chr
 tar -C by.chr  -xvzf phase1_release_v3.20101123.snps_indels_svs.genotypes.refpanel.EUR.vcf.gz.tgz
 ```
