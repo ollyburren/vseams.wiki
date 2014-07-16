@@ -38,7 +38,9 @@ Finally, save the file.
 
 Run script:
 
-`Rscript --vanilla ./support/R/generate_hapmap_recomb_regions.R`
+```
+Rscript --vanilla vseams/support/R/generate_hapmap_recomb_regions.R
+```
 
 ### Downloading and indexing 1000 genome files
 
