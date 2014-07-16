@@ -19,8 +19,7 @@ Versions used are in parenthesis.
 
 To install the latest versions of these modules in Ubuntu linux:
 
-`sudo cd;
-sudo cpan Config::IniFiles Term::ReadKey File::Path  File::Temp Data::Dumper Scalar::Util`
+```cpan Config::IniFiles Term::ReadKey File::Path  File::Temp Data::Dumper Scalar::Util
 
 Further help with installing modules is available [here](http://www.cpan.org/modules/INSTALL.html).
 
