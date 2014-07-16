@@ -51,8 +51,6 @@ First download genotype data for population you are interested in, we use EUR po
 
 ```
 curl -s ftp://share.sph.umich.edu/1000genomes/fullProject/2012.03.14/phase1_release_v3.20101123.snps_indels_svs.genotypes.refpanel.EUR.vcf.gz.tgz | tar -xvzf -
-mkdir by.chr
-tar -C by.chr  -xvzf phase1_release_v3.20101123.snps_indels_svs.genotypes.refpanel.EUR.vcf.gz.tgz
 ```
 
 Sometimes these are not sorted correctly and tabix will moan. It's relatively simple to sort the files based on position.
