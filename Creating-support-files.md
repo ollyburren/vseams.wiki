@@ -39,7 +39,7 @@ Finally, save the file.
 Run script:
 
 ```
-Rscript --vanilla vseams/support/R/generate_hapmap_recomb_regions.R
+R CMD BATCH --vanilla vseams/support/R/generate_hapmap_recomb_regions.R
 ```
 
 ### Downloading and indexing 1000 genome files
@@ -49,32 +49,45 @@ If you have all of the Perl and R libraries installed see [here](https://github.
 
 First download genotype data for population you are interested in, we use EUR population.
 
-`curl -s ftp://share.sph.umich.edu/1000genomes/fullProject/2012.03.14/phase1_release_v3.20101123.snps_indels_svs.genotypes.refpanel.EUR.vcf.gz.tgz`
-
-`mkdir by.chr`
-
-`tar -C by.chr  -xvzf phase1_release_v3.20101123.snps_indels_svs.genotypes.refpanel.EUR.vcf.gz.tgz`
+```
+curl -s ftp://share.sph.umich.edu/1000genomes/fullProject/2012.03.14/phase1_release_v3.20101123.snps_indels_svs.genotypes.refpanel.EUR.vcf.gz.tgz
+mkdir by.chr
+tar -C by.chr  -xvzf phase1_release_v3.20101123.snps_indels_svs.genotypes.refpanel.EUR.vcf.gz.tgz
+```
 
 Sometimes these are not sorted correctly and tabix will moan. It's relatively simple to sort the files based on position.
 
-`zcat file | head -1000 | grep -e '^##' > file.sort; zcat file | grep -ve '^##' | sort | -k2n > file.sort`
+```
+zcat file | head -1000 | grep -e '^##' > file.sort; zcat file | grep -ve '^##' | sort | -k2n > file.sort
+```
 
 Of course the above command can be looped but that is left as an exercise for the reader.
 
 Tabix works with bgzipped files therefore we need to convert and then we can create a tabix index.
-`for i in `\ls *.gz`;do echo "Processing $i"; zcat $i | bgzip -c > $(basename $i .gz).bgz;echo "TABIXing $i"; tabix -p vcf $(basename $i .gz).bgz; done`
+```
+for i in `\ls *.gz`; do 
+  echo "Processing $i"
+  zcat $i | bgzip -c > $(basename $i .gz).bgz
+  echo "TABIXing $i"
+  tabix -p vcf $(basename $i .gz).bgz
+done
+```
 
 Hopefully now we have a directory of tabixed index vcf files. Next step is to use these to compute LD genomewide based on the recombination regions we have created.
 
 ### Computing LD
 
-Open ./support/cal_r2_1kg_vcf.pl in a text editor and alter configuration settings. It's advisable to set the test flag to 1 when running initially to aid with debugging (see $logdir parameter also).
+Open vseams/support/cal_r2_1kg_vcf.pl in a text editor and alter configuration settings. It's advisable to set the test flag to 1 when running initially to aid with debugging (see $logdir parameter also).
 
-`perl cal_r2_1kg_vcf.pl > cal_r2_1kg_vcf.out 2>&1 &`
+```
+perl cal_r2_1kg_vcf.pl > cal_r2_1kg_vcf.out 2>&1 &
+```
 
 After this has run we next need to extract the r2 matrices from the R objects created. To do this open ./support/split_r2_1kg_vcf.pl in a text editor and alter the configuration settings.
 
-`perl split_r2_1kg_vcf.pl > split_r2_1kg_vcf.out 2>&1 &`
+```
+perl split_r2_1kg_vcf.pl > split_r2_1kg_vcf.out 2>&1 &
+```
 
 ### Creating index
 
@@ -83,4 +96,6 @@ Open ./support/create_hapmap_index.R in a text editor and update in.dir paramete
 
 Finally run 
 
-`Rscript --vanilla ./support/R/create_hapmap_index.R`
+```
+R CMD BATCH --vanilla ./support/R/create_hapmap_index.R
+```
