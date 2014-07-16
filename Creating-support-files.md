@@ -76,10 +76,10 @@ Hopefully now we have a directory of tabixed index vcf files. Next step is to us
 
 ### Computing LD
 
-Open vseams/support/cal_r2_1kg_vcf.pl in a text editor and alter configuration settings. It's advisable to set the test flag to 1 when running initially to aid with debugging (see $logdir parameter also).
+Open vseams/support/perl/cal_r2_1kg_vcf.pl in a text editor and alter configuration settings. It's advisable to set the test flag to 1 when running initially to aid with debugging (see $logdir parameter also).
 
 ```
-perl cal_r2_1kg_vcf.pl > cal_r2_1kg_vcf.out 2>&1 &
+perl vseams/support/perl/cal_r2_1kg_vcf.pl > cal_r2_1kg_vcf.out 2>&1 &
 ```
 
 After this has run we next need to extract the r2 matrices from the R objects created. To do this open ./support/split_r2_1kg_vcf.pl in a text editor and alter the configuration settings.
