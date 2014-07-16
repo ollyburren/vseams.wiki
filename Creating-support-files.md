@@ -58,18 +58,19 @@ tar -C by.chr  -xvzf phase1_release_v3.20101123.snps_indels_svs.genotypes.refpan
 Sometimes these are not sorted correctly and tabix will moan. It's relatively simple to sort the files based on position.
 
 ```
-zcat file | head -1000 | grep -e '^##' > file.sort; zcat file | grep -ve '^##' | sort | -k2n > file.sort
-```
-
-Of course the above command can be looped but that is left as an exercise for the reader.
-
-Tabix works with bgzipped files therefore we need to convert and then we can create a tabix index.
-```
-for i in `\ls *.gz`; do 
-  echo "Processing $i"
-  zcat $i | bgzip -c > $(basename $i .gz).bgz
-  echo "TABIXing $i"
-  tabix -p vcf $(basename $i .gz).bgz
+TABIX_BIN_DIR=PATH TO YOUR TABIX DIR
+export TABIX_BIN_DIR
+for i in `\ls *.gz`;do
+echo "Sorting $i"
+outfile=$(basename $i gz)sorted;
+zcat $i | head -1000 | grep -e '^##' > $outfile; zcat $i | grep -ve '^##' | sort -k2n > $outfile
+echo "BGZIP $outfile"
+bgzfile=$(basename $i .gz).bgz
+$TABIX_BIN_DIR/bgzip -c $outfile > $bgzfile
+\rm $outfile
+echo "Indexing $bgzfile"
+$TABIX_BIN_DIR/tabix -p vcf $(basename $i .gz).bgz
+echo "$outfile";
 done
 ```
 
