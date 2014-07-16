@@ -5,6 +5,16 @@ compute and store LD for blocks of the genome. In the future, and subject to int
 
 Note these files are required for VSEAMS to run but this is a one off setup task and once complete the files are relevant to all subsequent analysis.
 
+### First, create a directory where all your VSEAMS files will go
+We will make this directly below $HOME, but you may well want to put this somewhere where you have more storage.
+```
+cd
+mkdir vseams
+cd vseams
+git clone https://github.com/ollyburren/vseams.git
+mkdir output # this is where out.dir will point
+```
+
 ### Creating recombination blocks using HapMap data
 
 First download recombination data
@@ -16,7 +26,15 @@ http://hapmap.ncbi.nlm.nih.gov/downloads/recombination/2011-01_phaseII_B37/genet
 | tar -xvz
 ```
 
-Next open ./support/R/generate_hapmap_recomb_regions.R alter the recomb.dir parameter to the location of the downloaded recombination data (./2011-01_phaseII_B37_recombination). Alter the out.dir to point to a suitable location and save the file.
+Next open vseams/support/R/generate_hapmap_recomb_regions.R alter the recomb.dir parameter to the location of the downloaded recombination data (if you followed the suggestions above, this will be $HOME/vseams/2011-01_phaseII_B37_recombination - to check the value of $HOME, do 
+```
+echo $HOME
+```
+at a shell prompt, and replace $HOME by this string, for recomb.dir and out.dir below). 
+
+Alter the out.dir to point to a suitable location where you want the output to be put (if you followed the suggestions above, this will be $HOME/vseams/output).
+
+Finally, save the file.
 
 Run script:
 
