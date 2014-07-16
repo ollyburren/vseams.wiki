@@ -18,8 +18,8 @@ Versions used are in parenthesis.
 * Scalar::Util (v1.23) http://search.cpan.org/~pevans/Scalar-List-Utils-1.39/
 
 To install the latest versions of these modules in Ubuntu linux:
-      sudo cd
-      sudo cpan Config::IniFiles Term::ReadKey File::Path  File::Temp Data::Dumper Scalar::Util
+        sudo cd
+        sudo cpan Config::IniFiles Term::ReadKey File::Path  File::Temp Data::Dumper Scalar::Util
 
 ##R (note some of these have dependencies)
 
