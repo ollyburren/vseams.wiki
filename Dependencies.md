@@ -44,6 +44,13 @@ Further help with installing modules is available [here](http://www.cpan.org/mod
 * mvtnorm (v0.9-9995)
 * wgsea (v1.7.2)
 
+These can be installed within R as
+```
+> source("http://bioconductor.org/biocLite.R")
+> biocLite(c("biomaRt","GenomicRanges","rtracklayer","snpStats"))
+> install.packages(c("corpcor","data.table","Matrix","mvtnorm","wgsea"))
+```
+
 ### R sessioninfo()
 
 	> sessionInfo()
