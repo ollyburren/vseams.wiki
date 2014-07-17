@@ -74,11 +74,16 @@ done
 
 Hopefully now we have a directory of tabixed index vcf files. Next step is to use these to compute LD genomewide based on the recombination regions we have created.
 
+### Setting up _macd_
+
+VSEAMS uses [macd]( http://github.com/ollyburren/macd/). See the [wiki](https://github.com/ollyburren/macd/wiki) for further details on setting this component up. 
+
 ### Computing LD
 
 Open vseams/support/perl/cal_r2_1kg_vcf.pl in a text editor and alter configuration settings. It's advisable to set the test flag to 1 when running initially to aid with debugging.  If you have followed the locations above, then you should set
 ```
 use lib '$HOME/vseams/macd/lib';
+## this is the ini file created when macd was installed
 my $grid_cnf = 'FILL ME IN';
 my $log_dir = '$HOME/vseams/log';
 ```
