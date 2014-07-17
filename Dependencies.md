@@ -80,3 +80,9 @@ The R we used is:
 	 [5] lattice_0.20-29   plyr_1.8          RCurl_1.95-4.1    reshape2_1.2.2   
 	 [9] Rsamtools_1.12.3  stats4_3.1.0      stringr_0.6.2     tools_3.1.0      
 	[13] XML_3.96-1.1      zlibbioc_1.6.0   
+
+## macd
+macd is a simple perl interface to running a set of jobs on a compute farm, optimised for SGE but designed to be extensible. Get it from https://github.com/ollyburren/macd by 
+```
+git clone https://github.com/ollyburren/macd.git
+```
