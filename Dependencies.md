@@ -86,3 +86,4 @@ macd is a simple perl interface to running a set of jobs on a compute farm, opti
 ```
 git clone https://github.com/ollyburren/macd.git
 ```
+There is an example config file at `macd/example/ini/example.cnf`.  *WHAT CHANGES SHOULD BE MADE? WHERE SHOULD IT GO?*
