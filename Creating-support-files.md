@@ -76,8 +76,13 @@ Hopefully now we have a directory of tabixed index vcf files. Next step is to us
 
 ### Computing LD
 
-Open vseams/support/perl/cal_r2_1kg_vcf.pl in a text editor and alter configuration settings. It's advisable to set the test flag to 1 when running initially to aid with debugging (see $logdir parameter also).
-
+Open vseams/support/perl/cal_r2_1kg_vcf.pl in a text editor and alter configuration settings. It's advisable to set the test flag to 1 when running initially to aid with debugging.  If you have followed the locations above, then you should set
+```
+use lib '$HOME/vseams/macd/lib';
+my $grid_cnf = 'FILL ME IN';
+my $log_dir = '$HOME/vseams/log';
+```
+where `$HOME` is expanded as above.  Then run:
 ```
 perl vseams/support/perl/cal_r2_1kg_vcf.pl > cal_r2_1kg_vcf.out 2>&1 &
 ```
