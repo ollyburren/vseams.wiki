@@ -15,7 +15,7 @@ git clone https://github.com/ollyburren/vseams.git
 mkdir output # this is where out.dir will point
 ```
 
-### <a name="hapmap_re"></a> Creating recombination blocks using HapMap data
+### <a name="#hapmap_re"></a> Creating recombination blocks using HapMap data
 
 First download recombination data
 
