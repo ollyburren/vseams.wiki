@@ -87,8 +87,14 @@ use lib '$HOME/vseams/macd/lib';
 my $grid_cnf = 'FILL ME IN';
 my $log_dir = '$HOME/vseams/log';
 ```
-where `$HOME` is expanded as above.  Then run:
+where `$HOME` is expanded as above.
+Also fill in these variables with dir created using commands above.
 ```
+# location of recombination frequency based LD blocks from previous step
+my $DATADIR = 'FILL ME IN';
+my $OUTDIR = 'FILL ME IN';
+```
+Then run:
 perl vseams/support/perl/cal_r2_1kg_vcf.pl > cal_r2_1kg_vcf.out 2>&1 &
 ```
 
