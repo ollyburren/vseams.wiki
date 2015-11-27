@@ -88,7 +88,7 @@ my $grid_cnf = 'FILL ME IN';
 my $log_dir = '$HOME/vseams/log';
 ```
 where `$HOME` is expanded as above.
-Also fill in these variables with dir created in section [[Creating recombination blocks using HapMap data|hapmap_re]] above.
+Also fill in these variables with dir created in section [[Creating recombination blocks using HapMap data|#hapmap_re]] above.
 ```
 # location of recombination frequency based LD blocks from previous step
 my $DATADIR = 'FILL ME IN';
